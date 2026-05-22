@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+  <style>
+    .bg{fill:#ffffff}
+    .bar{fill:#67b7dc}
+    .label{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#0b2f4a}
+    .title{font-size:18px;font-weight:700;fill:#0b2f4a}
+  </style>
+  <rect class="bg" width="600" height="360"/>
+  <text x="20" y="36" class="title">Feature Importance (example)</text>
+  <!-- bars -->
+  <g transform="translate(160,60)">
+    <rect class="bar" x="0" y="0" width="320" height="26" rx="4"/>
+    <text class="label" x="-150" y="18">Heart Rate</text>
+
+    <rect class="bar" x="0" y="46" width="240" height="26" rx="4"/>
+    <text class="label" x="-150" y="64">Sleep Quality</text>
+
+    <rect class="bar" x="0" y="92" width="200" height="26" rx="4"/>
+    <text class="label" x="-150" y="110">Systolic BP</text>
+
+    <rect class="bar" x="0" y="138" width="140" height="26" rx="4"/>
+    <text class="label" x="-150" y="156">Activity</text>
+
+    <rect class="bar" x="0" y="184" width="90" height="26" rx="4"/>
+    <text class="label" x="-150" y="202">Age</text>
+  </g>
+</svg>
